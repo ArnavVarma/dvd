@@ -6,7 +6,7 @@ from setuptools.command.install import install
 
 class Custom(install):
     def run(self):
-        print 'Downloading weights for vgg net ....'
+        print 'Downloading weights for vgg net ..'
         if(not os.path.isfile('/tmp/vgg16_weights.npz')):
             os.system(
                 'wget https://www.cs.toronto.edu/~frossard/vgg16/vgg16_weights.npz -P /tmp/ ')
